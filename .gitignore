@@ -1,0 +1,12 @@
+node_modules/
+dist/
+design/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Optional Actions deployment kept locally; publishing uses gh-pages.
+.github/workflows/deploy.yml
