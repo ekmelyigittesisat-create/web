@@ -10,3 +10,5 @@ Thumbs.db
 
 # Optional Actions deployment kept locally; publishing uses gh-pages.
 .github/workflows/deploy.yml
+
+.publish/
