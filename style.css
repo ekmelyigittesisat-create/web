@@ -54,8 +54,8 @@ em{font-style:normal;color:var(--copper)}
 .navbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav-inner{height:var(--nav-h);display:flex;align-items:center;gap:36px}
 .brand{display:inline-flex;align-items:center;flex-shrink:0}
-.brand-mark{width:78px;height:auto}
-.brand-name{font-family:var(--display);font-size:22px;font-weight:700;line-height:1.2;letter-spacing:.02em;color:var(--cream);white-space:nowrap;border-left:1px solid var(--copper);margin-left:18px;padding-left:18px}
+.brand-mark{width:92px;height:auto}
+.brand-name{font-family:var(--display);font-size:22px;line-height:1.24;letter-spacing:.07em;color:var(--cream);white-space:nowrap;border-left:1px solid var(--copper);margin-left:18px;padding-left:18px}
 .navbar nav{display:flex;gap:clamp(22px,2.9vw,50px);margin-left:auto;font-size:17px;font-weight:500;color:var(--cream)}
 .navbar nav a{padding-block:10px;transition:color .2s}
 .navbar nav a:hover{color:var(--copper-light)}
@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);padding-top:52px;font-size:16px}
   .navbar nav{gap:22px;font-size:16px}
   .nav-inner{gap:24px}
   .nav-cta{padding-inline:18px;font-size:16px}
-  .brand-mark{width:70px}.brand-name{font-size:19px;margin-left:14px;padding-left:14px}
+  .brand-mark{width:78px}.brand-name{font-size:19px;margin-left:14px;padding-left:14px}
   .systems-grid,.about-grid,.contact-grid{gap:48px}
   .contact-details{padding-left:40px}
   .brochure-grid{grid-template-columns:repeat(3,1fr);gap:36px 28px}
@@ -218,8 +218,8 @@ footer{border-top:1px solid var(--line);padding-top:52px;font-size:16px}
   h2{font-size:clamp(34px,9.4vw,52px)}
   .eyebrow{font-size:14px;letter-spacing:.08em;margin-bottom:16px}
   .button,.text-link{font-size:18px}
-  .brand-mark{width:74px}
-  .brand-name{font-size:23px}
+  .brand-mark{width:86px}
+  .brand-name{font-size:21px}
   .hero-photo img{position:relative;height:auto;aspect-ratio:1/1.02;object-position:30% 0}
   .hero-photo:after{inset:0 0 auto;height:calc(102vw + 1px);background:linear-gradient(180deg,transparent 25%,#0a0908b3 58%,var(--bg) 97%)}
   .hero:after{display:none}
@@ -269,7 +269,7 @@ footer{border-top:1px solid var(--line);padding-top:52px;font-size:16px}
   .whatsapp-float{right:12px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:350px){
-  .brand-mark{width:60px}.brand-name{font-size:18px;margin-left:10px;padding-left:10px}
+  .brand-mark{width:70px}.brand-name{font-size:17px;margin-left:10px;padding-left:10px}
   .hero-keywords{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
