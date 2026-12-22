@@ -33,7 +33,6 @@ em{font-style:normal;color:var(--copper)}
 
 .button{display:inline-flex;justify-content:center;align-items:center;gap:14px;min-height:60px;padding:14px 32px;background:linear-gradient(180deg,#b06a42,#9c5933);color:#fff;font-size:17px;font-weight:600;transition:filter .2s}
 .button:hover{filter:brightness(1.14)}
-.button span{font-size:1.2em;line-height:1}
 .text-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:17px;font-weight:500;color:var(--cream);border-bottom:1px solid #f3e6da80;transition:color .2s,border-color .2s}
 .text-link:hover{color:var(--copper-light);border-color:currentColor}
 
@@ -75,7 +74,6 @@ em{font-style:normal;color:var(--copper)}
 .system-legend a{display:flex;align-items:center;gap:18px;min-height:52px;padding-block:10px;border-bottom:1px solid var(--line);color:var(--cream);transition:color .2s}
 .system-legend a>span{color:var(--copper);font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
 .system-legend strong{font-weight:500}
-.system-legend i{font-style:normal;margin-left:auto;color:var(--copper)}
 .system-legend a:hover{color:var(--copper-light)}
 .building-map{position:relative}
 .building-image{width:100%;height:auto;filter:brightness(.8) saturate(.85) contrast(1.05)}
@@ -108,8 +106,7 @@ em{font-style:normal;color:var(--copper)}
 .service-detail{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;margin-top:24px;color:var(--copper)}
 .service-card.wide{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .wide h3{margin-top:0}
-.round-link{display:grid;place-items:center;border:1px solid var(--copper);color:var(--copper-light);border-radius:50%;width:62px;height:62px;font-size:24px;flex-shrink:0;transition:background .2s,color .2s}
-.round-link:hover{background:var(--copper-deep);color:#fff}
+.wide .text-link{flex-shrink:0}
 
 /* Hakkımızda */
 .about{background:var(--surface)}
@@ -127,7 +124,6 @@ em{font-style:normal;color:var(--copper)}
 /* Referanslar */
 .reference-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
 .reference-title{display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--copper);padding-bottom:20px;color:var(--copper)}
-.reference-title>span:last-child{margin-left:auto;font-size:26px}
 .reference-title h3{font-size:26px;font-weight:600}
 .reference-group li{border-bottom:1px solid var(--line);padding-block:18px;font-size:21px;color:var(--cream)}
 
@@ -229,6 +225,7 @@ footer{border-top:1px solid var(--line);padding-top:52px;font-size:16px}
   .hero-signature b{border:0;padding:0;font-size:22px}
   .section-heading{margin-bottom:38px}
   .service-card{padding:32px 26px}
+  .service-card.wide{flex-direction:column;align-items:flex-start}
   .service-detail{font-size:14px}
   .about-grid,.contact-grid,.reference-grid{grid-template-columns:1fr;gap:44px}
   .about-visual{height:380px}
