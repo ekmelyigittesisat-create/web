@@ -21,3 +21,7 @@ Canonical URL, paylaşım etiketleri, kuruluş bilgileri, robots.txt ve sitemap.
 Vercel, `main` dalından Vite projesini derler; çıktı klasörü `dist` olarak vercel.json içinde tanımlıdır. Vercel Domains bölümünde `alanyasutesisati.com` ve `www.alanyasutesisati.com` eklenmeli; www adresi ana adrese yönlendirilmelidir. DNS hedefleri Vercel panelinde bu alan adı için gösterilen değerlerden alınmalıdır. DNS ve SSL ayarları kaynak kodundan ayrı yönetilir.
 
 GitHub Pages geçici adresi çalışmaya devam eder. Vercel ile çakışmaması için GitHub Pages'e özel alan adı atanmaz. Göreli dosya yolları hem `/web/` hem kök alan adını destekler.
+
+## Hizmet sayfaları ve SEO
+
+Hizmet sayfalarının başlık, açıklama ve metinleri `scripts/service-pages.mjs` dosyasındadır. `npm run dev` ve `npm run build` bu dosyadan `alanya-*/index.html` sayfalarını ve `public/sitemap.xml` dosyasını üretir; üretilen sayfalar elle düzenlenmez. Üst menü ve alt bölüm `index.html` dosyasından alınır.

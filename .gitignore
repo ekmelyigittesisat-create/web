@@ -12,3 +12,6 @@ Thumbs.db
 .github/workflows/deploy.yml
 
 .publish/
+
+# scripts/build-pages.mjs tarafından üretilir
+/alanya-*/

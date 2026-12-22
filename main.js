@@ -20,6 +20,7 @@ document.addEventListener('keydown', event => {
 });
 window.matchMedia('(min-width: 1081px)').addEventListener('change', closeMenu);
 const dialog = document.querySelector('.image-dialog');
+if (dialog) {
 const dialogImage = dialog.querySelector('img');
 document.querySelectorAll('.brochure-item, .building-zoom').forEach(button => {
   button.addEventListener('click', () => {
@@ -34,4 +35,5 @@ document.querySelectorAll('.brochure-item, .building-zoom').forEach(button => {
 dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 dialog.addEventListener('close', () => document.body.classList.remove('dialog-open'));
+}
 document.querySelector('#year').textContent = new Date().getFullYear();
