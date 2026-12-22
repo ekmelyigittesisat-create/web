@@ -36,6 +36,20 @@ em{font-style:normal;color:var(--copper)}
 .text-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:17px;font-weight:500;color:var(--cream);border-bottom:1px solid #f3e6da80;transition:color .2s,border-color .2s}
 .text-link:hover{color:var(--copper-light);border-color:currentColor}
 
+/* Tıklanabilir yer işareti: yuvarlak içinde ince ok */
+.button:after,.text-link:after,.system-legend a:after{content:'';flex-shrink:0;width:34px;height:34px;border-radius:50%;background:center/17px no-repeat;transition:transform .25s,background-color .25s}
+.button:after{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239c5933' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E");margin-right:-12px}
+.button:hover:after,.text-link:hover:after,.system-legend a:hover:after{transform:translateX(5px)}
+.nav-cta:after{width:28px;height:28px;background-size:14px;background-color:var(--copper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0908' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E");margin-right:-10px}
+.text-link:after,.system-legend a:after{width:30px;height:30px;background-size:14px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e6a67d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E");border:1px solid #d58a5d99}
+.text-link{border-bottom:0;gap:14px}
+.system-legend a:after{margin-left:auto}
+.text-link[href="#hizmetler"]:after{transform:rotate(90deg)}
+.text-link[href="#hizmetler"]:hover:after{transform:translateY(4px) rotate(90deg)}
+.text-link:hover:after,.system-legend a:hover:after{background-color:#d58a5d33}
+.brochure-item>span:after{content:'';flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid #d58a5d99;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3e6da' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7'/%3E%3C/svg%3E") center/16px no-repeat;transition:background-color .25s}
+.brochure-item:hover>span:after{background-color:var(--copper-deep)}
+
 /* Üst menü */
 .navbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav-inner{height:var(--nav-h);display:flex;align-items:center;gap:36px}
@@ -133,7 +147,7 @@ em{font-style:normal;color:var(--copper)}
 .brochure-item{border:0;background:none;text-align:left;color:var(--cream);min-width:0}
 .brochure-item img{width:100%;height:auto;aspect-ratio:866/1818;object-fit:cover;outline:1px solid var(--line);filter:brightness(.6) sepia(.28) saturate(.75);transition:filter .3s}
 .brochure-item:hover img,.brochure-item:focus-visible img{filter:brightness(.95)}
-.brochure-item>span{display:block;font-size:16px;font-weight:500;line-height:1.4;margin-top:14px}
+.brochure-item>span{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;font-size:16px;font-weight:500;line-height:1.4;margin-top:14px}
 
 /* İletişim */
 .contact{background:linear-gradient(90deg,#0a0908e0,#0a0908a6),url('/footer_bg.jpg') center/cover}
