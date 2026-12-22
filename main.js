@@ -18,7 +18,7 @@ document.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape') closeMenu();
 });
-window.matchMedia('(min-width: 1001px)').addEventListener('change', closeMenu);
+window.matchMedia('(min-width: 1081px)').addEventListener('change', closeMenu);
 const dialog = document.querySelector('.image-dialog');
 const dialogImage = dialog.querySelector('img');
 document.querySelectorAll('.brochure-item, .building-zoom').forEach(button => {
