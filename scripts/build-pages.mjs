@@ -2,7 +2,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { areas, pages } from './service-pages.mjs';
 
-const SITE = 'https://alanyasutesisati.com/';
+const SITE = 'https://www.alanyasutesisati.com/';
 const root = new URL('../', import.meta.url);
 const home = readFileSync(new URL('index.html', root), 'utf8').replace(/\r\n/g, '\n');
 const pick = (start, end) => {

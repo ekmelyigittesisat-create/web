@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alanyasutesisati.com/sitemap.xml
+Sitemap: https://www.alanyasutesisati.com/sitemap.xml
