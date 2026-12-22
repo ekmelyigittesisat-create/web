@@ -151,6 +151,10 @@ em{font-style:normal;color:var(--copper)}
 .phone{display:block;width:fit-content;font-family:var(--display);font-size:clamp(36px,3.5vw,54px);font-weight:600;letter-spacing:-.03em;line-height:1.2;color:var(--copper-light);white-space:nowrap;margin:12px 0 26px}
 .contact-actions{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center}
 .contact-actions .button{padding-inline:24px}
+.secondary-contact{border-top:1px solid var(--line);margin-top:32px;padding-top:22px}
+.secondary-contact>span{display:block;font-size:16px;color:var(--muted)}
+.secondary-contact>a{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:23px;font-weight:600;color:var(--cream)}
+.secondary-contact>a:hover{color:var(--copper-light)}
 
 /* Alt bölüm */
 footer{border-top:1px solid var(--line);padding-top:52px;font-size:16px}
