@@ -12,4 +12,12 @@ Node.js 24 ile `npm ci`, ardından `npm run dev`.
 
 GitHub Pages kaynağı: `gh-pages` dalı, `/` klasörü. Geçici site adresi: https://ekmelyigittesisat-create.github.io/web/
 
-Göreli dosya yolları sayesinde site `/web/` altında ve ileride bağlanacak özel alan adında çalışır. Alan adı henüz satın alınmamış veya yapılandırılmamıştır.
+## Ana alan adı ve Vercel
+
+Ana site adresi: https://alanyasutesisati.com/
+
+Canonical URL, paylaşım etiketleri, kuruluş bilgileri, robots.txt ve sitemap.xml bu alan adını kullanır. Marka adı Ekmel Yiğit Tesisat, iletişim e-postası ekmelyigittesisat@gmail.com olarak korunur.
+
+Vercel, `main` dalından Vite projesini derler; çıktı klasörü `dist` olarak vercel.json içinde tanımlıdır. Vercel Domains bölümünde `alanyasutesisati.com` ve `www.alanyasutesisati.com` eklenmeli; www adresi ana adrese yönlendirilmelidir. DNS hedefleri Vercel panelinde bu alan adı için gösterilen değerlerden alınmalıdır. DNS ve SSL ayarları kaynak kodundan ayrı yönetilir.
+
+GitHub Pages geçici adresi çalışmaya devam eder. Vercel ile çakışmaması için GitHub Pages'e özel alan adı atanmaz. Göreli dosya yolları hem `/web/` hem kök alan adını destekler.
